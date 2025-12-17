@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(copy:*)",
+      "Bash(python seed_database.py:*)",
+      "Bash(python verify_data.py:*)",
+      "Bash(python:*)",
+      "Bash(curl -s http://localhost:11434/api/tags)",
+      "Bash(dir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

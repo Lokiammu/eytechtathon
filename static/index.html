@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retail Chatbot - E-commerce</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🛍️ Retail Chatbot</h1>
+            <p>Your AI Shopping Assistant</p>
+            <div class="session-info">
+                <span id="session-status">Session: Not started</span>
+                <button onclick="clearSession()" class="clear-btn">Clear Session</button>
+            </div>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <div class="welcome-message">
+                <h2>👋 Welcome!</h2>
+                <p>I'm your shopping assistant. I can help you:</p>
+                <ul>
+                    <li>Find products near you</li>
+                    <li>Check availability at nearby stores</li>
+                    <li>Place orders and track them</li>
+                    <li>Handle returns and exchanges</li>
+                </ul>
+                <p><strong>Start by saying "Hi" or ask me anything!</strong></p>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-container">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your message here..."
+                onkeypress="handleKeyPress(event)"
+            >
+            <button onclick="sendMessage()" id="sendBtn">Send</button>
+        </div>
+
+        <!-- Debug Panel -->
+        <div class="debug-panel">
+            <button onclick="toggleDebug()" class="debug-toggle">🔧 Debug Info</button>
+            <div id="debugInfo" class="debug-content" style="display: none;">
+                <h4>Debug Information</h4>
+                <div id="debugData">
+                    <p>Session ID: <span id="debugSessionId">-</span></p>
+                    <p>Location: <span id="debugLocation">Not set</span></p>
+                    <p>Store: <span id="debugStore">-</span></p>
+                    <p>Cart Items: <span id="debugCart">0</span></p>
+                    <p>Last Response Time: <span id="debugTime">-</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
